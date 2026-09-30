@@ -1,1 +1,0 @@
-Welcome to Exoprosopa Wiki. This wiki contains progression guide and optimal strategy for each sector.
